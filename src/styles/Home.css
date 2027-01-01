@@ -1,0 +1,253 @@
+.home {
+  text-align: center;
+  padding: 20px;
+  color: #2F4F4F; /* Charcoal */
+}
+
+/* Offer Banner Styles */
+.offer-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  margin-bottom: 40px;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.offer-banner .banner-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+
+.offer-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: #708090; /* Slate Gray */
+  color: #F7F7F7; /* Light Gray */
+  padding: 10px 20px;
+  font-size: 24px;
+  border-radius: 5px;
+}
+
+/* Featured Products Styles */
+.featured-products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.book-card {
+  background-color: #1B1F3B; /* Charcoal */
+  border: 1px solid #708090; /* Slate Gray */
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+.book-image-container img {
+  width: 255px;
+  height: 300px;
+  padding: 20px; /* Add padding to create the gap */
+  box-sizing: border-box; /* Include padding in the element's total width and height */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 20px;
+  margin-left: 25px;
+}
+
+.book-name {
+  font-size: 20px;
+  color: #F7F7F7; /* Light Gray */
+  margin-bottom: 10px;
+}
+
+.book-author,
+.book-price,
+.book-description {
+  font-size: 16px;
+  color: #AEB7C6; /* Slate Gray */
+  margin-bottom: 10px;
+}
+
+.book-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #708090; /* Slate Gray */
+  color: #F7F7F7; /* Light Gray */
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.book-link:hover {
+  background-color: #FF6F61; /* Coral */
+}
+
+/* Bestseller Books Styles */
+.bestseller-books {
+  margin: 40px 0;
+  position: relative; /* Added for button positioning */
+}
+
+.bestseller-book-card {
+  display: flex;
+  align-items: center;
+  height: 350px;
+  background-color: #1B1F3B; /* Charcoal */
+  border: 1px solid #708090; /* Slate Gray */
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.bestseller-book-image img {
+  width: 200px;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  margin-right: 20px;
+}
+
+.bestseller-book-info {
+  flex: 1;
+  text-align: left;
+}
+
+.bestseller-book-name {
+  font-size: 24px;
+  color: #F7F7F7; /* Light Gray */
+  margin-bottom: 10px;
+}
+
+.bestseller-book-author {
+  font-size: 18px;
+  color: #AEB7C6; /* Slate Gray */
+  margin-bottom: 10px;
+}
+
+.bestseller-book-description {
+  font-size: 16px;
+  color: #AEB7C6; /* Slate Gray */
+  margin-bottom: 20px;
+}
+
+.bestseller-book-read-more {
+  display: block;
+  margin-bottom: 20px;
+  color: #FF6F61; /* Coral */
+  text-decoration: none;
+  background-color: transparent;
+  border: none;
+}
+
+.bestseller-book-read-more:hover {
+  color: white;
+}
+
+.bestseller-book-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bestseller-book-price {
+  font-size: 20px;
+  color: #F7F7F7; /* Light Gray */
+}
+
+/* Carousel Navigation Styles */
+.carousel-buttons {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none; /* Allow clicking through */
+}
+
+.carousel-button {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  pointer-events: auto; /* Allow clicking on the buttons */
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+/* Dot Counter Styles */
+.dot-counter {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #708090; /* Slate Gray */
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #FF6F61; /* Coral */
+}
+
+h1 {
+  font-size: 30px;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+  .offer-text {
+    font-size: 18px;
+    padding: 8px 16px;
+  }
+
+  .book-card {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .bestseller-book-card {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .bestseller-book-image img {
+    width: 100%;
+    height: 200px;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .bestseller-book-info {
+    text-align: center;
+  }
+
+  .bestseller-book-actions {
+    justify-content: center;
+  }
+
+  .carousel-buttons {
+    display: none;
+  }
+}

@@ -1,0 +1,116 @@
+footer {
+  background-color: #2F4F4F; /* Secondary Color */
+  color: #F7F7F7; /* Light Grey */
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Align items to the start and end */
+  height: 300px; /* Footer height */
+  flex-direction: column; /* Align content vertically */
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-grow: 1; /* Ensure it takes all available space */
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px; /* Adjusted gap between items */
+}
+
+.site-links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  margin-right: 50px;
+}
+
+.site-links a {
+  color: #F7F7F7; /* Light Grey */
+  text-decoration: none;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+
+.site-links a:hover {
+  color: #708090; /* Accent Color */
+}
+
+.social-media {
+  display: flex;
+  gap: 20px; /* Increased gap between social media icons */
+  margin-top: 10px; /* Adjusted margin for spacing */
+}
+
+.social-media a {
+  color: #F7F7F7; /* Light Grey */
+  font-size: 28px;
+  transition: color 0.3s;
+}
+
+.social-media a:hover {
+  color: #708090; /* Accent Color */
+}
+
+.footer-address {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align address to the left */
+  margin-top: 10px; /* Adjusted margin for spacing */
+  margin-left: 50px;
+}
+
+.footer-bottom {
+  text-align: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.footer-bottom hr {
+  border: 0;
+  height: 3px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  background-color: #F7F7F7; /* Light Grey */
+  align-self: flex-end; /* Align hr to the bottom */
+}
+
+footer p {
+  font-size: 24px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px; /* Adjusted gap between items */
+  }
+
+  .site-links a {
+    font-size: 20px; /* Adjusted font size for smaller screens */
+  }
+
+  .social-media {
+    margin-top: 20px; /* Increased margin for spacing */
+  }
+
+  .social-media a {
+    font-size: 24px; /* Adjusted font size for smaller screens */
+  }
+
+  .footer-address {
+    margin-top: 20px; /* Increased margin for spacing */
+    text-align: center; /* Center align text */
+  }
+}

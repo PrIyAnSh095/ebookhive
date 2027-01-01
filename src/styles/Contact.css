@@ -1,0 +1,126 @@
+/* Contact.css */
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.headline {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 50px;
+  color: navy;
+}
+
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.contact-section .contact-info {
+  display: flex;
+  align-items: center;
+}
+
+.contact-section .contact-info h2 {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.contact-section .contact-info p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.icon {
+  font-size: 24px;
+  color: blue;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: row; /* Stack form elements horizontally */
+  margin-bottom: 20px;
+/*  flex-wrap: wrap; */
+}
+
+.map iframe {
+  flex: 1 1 50%; /* Take 50% width and allow wrapping */
+  height: 600px;
+  width: 500px; /* Adjust the height as needed */
+  margin-left: 30px; /* Add spacing between form and map on desktop */
+}
+
+.form-container {
+  flex: 1 1 50%; /* Take 50% width and allow wrapping */
+  height: 400px;
+  margin-right: 20px; /* Add spacing between form and map on desktop */
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Full width for form items */
+}
+
+.contact-form input {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%; /* Full width for input on mobile */
+}
+
+.contact-form textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%; /* Full width for textarea on mobile */
+  height: 200px; /* Adjust the height as needed */
+}
+
+.contact-form button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-form h2 {
+  text-align: center;
+}
+
+.contact-form button:hover {
+  background-color: #0056b3;
+}
+
+/* Media Query for Mobile Screens */
+@media (max-width: 768px) {
+  .contact-form {
+    flex-direction: column; /* Stack form elements vertically */
+  }
+
+  .map iframe{
+    flex: 1 1 100%; /* Take full width on mobile */
+    margin-left: 0; /* Reset margin */
+    margin-right: 0; /* Reset margin */
+    margin-bottom: 20px; /* Add spacing */
+    height: 300px; /* Adjust the height as needed */    
+  }
+  .form-container {
+    flex: 1 1 100%; /* Take full width on mobile */
+    margin-left: 0; /* Reset margin */
+    margin-right: 0; /* Reset margin */
+    margin-bottom: 20px; /* Add spacing */
+    height: 300px; /* Adjust the height as needed */
+  }
+}
